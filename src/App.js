@@ -5,6 +5,9 @@ import ReactGA from "react-ga4";
 import Homepage from "./pages/homepage";
 import About from "./pages/about";
 import Projects from "./pages/projects";
+import ResumePage from "./pages/resume";
+import WorkSamplesPage from "./pages/workSamples";
+import AchievementsPage from "./pages/achievements";
 import Articles from "./pages/articles";
 import ReadArticle from "./pages/readArticle";
 import Contact from "./pages/contact";
@@ -24,6 +27,9 @@ function App() {
 		<div className="App">
 			<Routes>
 				<Route path="/" element={<Homepage />} />
+				<Route path="/resume" element={<ResumePage />} />
+				<Route path="/work-samples" element={<WorkSamplesPage />} />
+				<Route path="/achievements" element={<AchievementsPage />} />
 				<Route path="/about" element={<About />} />
 				<Route path="/projects" element={<Projects />} />
 				<Route path="/articles" element={<Articles />} />

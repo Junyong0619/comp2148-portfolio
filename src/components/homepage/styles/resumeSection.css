@@ -1,0 +1,173 @@
+@import "../../../data/styles.css";
+
+/* Stronger body text on resume (accessibility / readability) */
+.resume-section {
+	--resume-body-color: #52525b;
+	--resume-muted-color: #5c5c66;
+	padding-top: 48px;
+}
+
+.resume-section .card-title {
+	color: var(--primary-color);
+}
+
+.resume-section .card-icon {
+	color: var(--resume-muted-color);
+}
+
+.resume-section-body {
+	text-align: left;
+}
+
+.resume-pdf-row {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.5rem;
+	margin-bottom: 1.5rem;
+	padding-bottom: 1.25rem;
+	border-bottom: 1px solid var(--quaternary-color);
+}
+
+.resume-pdf-download {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	font-family: var(--secondary-font);
+	font-weight: 700;
+	font-size: 0.95rem;
+	color: var(--link-color);
+	text-decoration: none;
+}
+
+.resume-pdf-download:hover {
+	text-decoration: underline;
+	color: var(--primary-color);
+}
+
+.resume-pdf-icon {
+	font-size: 1.15rem;
+}
+
+.resume-pdf-note {
+	font-size: 0.85rem;
+	color: var(--resume-muted-color);
+	line-height: 1.45;
+	max-width: 36rem;
+}
+
+.resume-block {
+	margin-bottom: 1.75rem;
+}
+
+.resume-block:last-child {
+	margin-bottom: 0;
+}
+
+.resume-block-title {
+	font-family: var(--secondary-font);
+	font-weight: 700;
+	font-size: 1rem;
+	color: var(--primary-color);
+	margin-bottom: 0.65rem;
+}
+
+.resume-objective {
+	margin: 0;
+	line-height: 1.55;
+	color: var(--resume-body-color);
+	font-size: 0.95rem;
+}
+
+.resume-list {
+	margin: 0;
+	padding-left: 1.25rem;
+	color: var(--resume-body-color);
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+
+.resume-list li {
+	margin-bottom: 0.35rem;
+}
+
+.resume-skills-grid {
+	display: grid;
+	gap: 1rem;
+}
+
+@media (min-width: 640px) {
+	.resume-skills-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+.resume-skill-group p {
+	margin: 0.25rem 0 0;
+	line-height: 1.5;
+	color: var(--resume-body-color);
+	font-size: 0.9rem;
+}
+
+.resume-skill-label {
+	font-weight: 600;
+	font-size: 0.85rem;
+	color: var(--primary-color);
+}
+
+.resume-job {
+	margin-bottom: 1.5rem;
+}
+
+.resume-job:last-child {
+	margin-bottom: 0;
+}
+
+.resume-job-header {
+	display: flex;
+	flex-direction: column;
+	gap: 0.15rem;
+	margin-bottom: 0.5rem;
+}
+
+.resume-job-title {
+	font-weight: 700;
+	color: var(--primary-color);
+	font-size: 0.95rem;
+}
+
+.resume-job-role {
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: var(--resume-muted-color);
+}
+
+.resume-job-bullets {
+	margin-top: 0;
+}
+
+.resume-education {
+	margin-bottom: 1rem;
+}
+
+.resume-education:last-child {
+	margin-bottom: 0;
+}
+
+.resume-edu-school {
+	font-weight: 700;
+	color: var(--primary-color);
+	font-size: 0.95rem;
+}
+
+.resume-edu-program {
+	color: var(--resume-body-color);
+	font-size: 0.9rem;
+}
+
+.resume-edu-dates {
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: var(--resume-muted-color);
+	margin-top: 0.2rem;
+}

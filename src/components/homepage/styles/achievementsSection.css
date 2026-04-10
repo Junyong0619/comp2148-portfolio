@@ -1,0 +1,104 @@
+@import "../../../data/styles.css";
+
+.achievements-section {
+	padding-top: 48px;
+}
+
+.achievements-section .card-title {
+	color: #000000;
+}
+
+.achievements-section .card-icon {
+	color: #000000;
+}
+
+.achievements-body {
+	text-align: left;
+}
+
+.achievements-intro {
+	margin: 0 0 1.25rem;
+	line-height: 1.55;
+	color: #000000;
+	font-size: 0.95rem;
+}
+
+.achievements-list {
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.achievement-row {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 1rem;
+	flex-wrap: wrap;
+}
+
+.achievement-text {
+	flex: 1;
+	min-width: 200px;
+}
+
+.achievement-title {
+	font-weight: 700;
+	color: #000000;
+	font-size: 0.95rem;
+}
+
+.achievement-subtitle {
+	color: #000000;
+	font-size: 0.9rem;
+	font-weight: 600;
+	margin-top: 0.2rem;
+}
+
+.achievement-dates {
+	font-size: 0.85rem;
+	font-weight: 600;
+	color: #000000;
+	margin-top: 0.25rem;
+}
+
+.achievement-detail {
+	margin: 0.5rem 0 0;
+	line-height: 1.5;
+	color: #000000;
+	font-size: 0.9rem;
+}
+
+.achievement-logo {
+	width: 56px;
+	height: 56px;
+	object-fit: contain;
+	border-radius: 8px;
+	flex-shrink: 0;
+}
+
+.achievements-highlights {
+	margin-top: 1.75rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--quaternary-color);
+}
+
+.achievements-highlights-title {
+	font-family: var(--secondary-font);
+	font-weight: 700;
+	font-size: 0.95rem;
+	color: #000000;
+	margin-bottom: 0.65rem;
+}
+
+.achievements-highlights-list {
+	margin: 0;
+	padding-left: 1.25rem;
+	color: #000000;
+	font-size: 0.9rem;
+	line-height: 1.55;
+}
+
+.achievements-highlights-list li {
+	margin-bottom: 0.45rem;
+}

@@ -30,7 +30,7 @@ const Contact = () => {
 			</Helmet>
 
 			<div className="page-content">
-				<NavBar active="contact" />
+				<NavBar />
 				<div className="content-wrapper">
 					<div className="contact-logo-container">
 						<div className="contact-logo">
@@ -49,8 +49,8 @@ const Contact = () => {
 							suggestions. If you have a specific question or
 							comment, please feel free to email me directly at
 							&nbsp;{" "}
-							<a 
-								href="https://mail.google.com/mail/?view=cm&fs=1&to=dmsql6829@gmail.com"
+							<a
+								href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(INFO.main.email)}`}
 								target="_blank"
 								rel="noreferrer"
 							>

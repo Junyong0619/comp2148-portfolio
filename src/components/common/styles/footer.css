@@ -19,8 +19,10 @@
 
 .footer-nav-link-list {
 	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 14px;
 	list-style: none;
-	justify-content: space-between;
+	justify-content: flex-start;
 	align-items: center;
 }
 

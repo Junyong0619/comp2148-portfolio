@@ -11,6 +11,8 @@ import INFO from "../../data/user";
 import "./styles/socials.css";
 
 const Socials = () => {
+	const mailtoHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(INFO.main.email)}`;
+
 	return (
 		<div className="socials">
 			<div className="social">
@@ -43,11 +45,7 @@ const Socials = () => {
 
 			<div className="email">
 				<div className="email-wrapper">
-					<a 
-						href="https://mail.google.com/mail/?view=cm&fs=1&to=dmsql6829@gmail.com"
-						target="_blank"
-						rel="noreferrer"
-					>
+					<a href={mailtoHref} target="_blank" rel="noreferrer">
 						<div className="social-icon">
 							<FontAwesomeIcon icon={faEnvelope} />
 						</div>

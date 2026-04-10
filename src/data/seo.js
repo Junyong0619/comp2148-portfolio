@@ -2,36 +2,91 @@ const SEO = [
 	{
 		page: "home",
 		description:
-			"I am a backend developer with expertise in Node.js. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies.",
-		keywords: ["Tharindu", "Tharindu N", "Tharindu Nayanajith"],
+			"Junyong Choi — George Brown College Computer Programming & Analysis student. Profile and introduction; resume, work samples, and achievements on dedicated pages.",
+		keywords: [
+			"Junyong Choi",
+			"George Brown College",
+			"Computer Programming and Analysis",
+			"ASP.NET",
+			"PostgreSQL",
+			"portfolio",
+		],
+	},
+
+	{
+		page: "resume",
+		description:
+			"Resume: objective, qualifications, technical skills, student project experience (ASP.NET, PHP, Java), and education.",
+		keywords: [
+			"Junyong Choi",
+			"resume",
+			"George Brown College",
+			"full-stack",
+			"GitHub",
+		],
+	},
+
+	{
+		page: "work-samples",
+		description:
+			"Work samples: ticketing app, PHP quiz, Java payroll, data modeling, and GitHub repositories for the CPA program.",
+		keywords: [
+			"Junyong Choi",
+			"GitHub",
+			"student projects",
+			"work samples",
+			"portfolio",
+		],
+	},
+
+	{
+		page: "achievements",
+		description:
+			"Development and achievements: academic progress at George Brown College, prior studies, and academic accomplishments.",
+		keywords: [
+			"Junyong Choi",
+			"George Brown College",
+			"achievements",
+			"education",
+		],
 	},
 
 	{
 		page: "about",
 		description:
-			"I am a backend developer with expertise in Node.js. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies.",
-		keywords: ["Tharindu", "Tharindu N", "Tharindu Nayanajith"],
+			"About Junyong Choi: CPA student focused on backend development, full-stack coursework, and collaborative Git-based project delivery.",
+		keywords: [
+			"Junyong Choi",
+			"George Brown College",
+			"backend developer",
+			"student developer",
+		],
 	},
 
 	{
 		page: "articles",
 		description:
-			"Chronological collection of my long-form thoughts on programming, leadership, product design, and more.",
-		keywords: ["Tharindu", "Tharindu N", "Tharindu Nayanajith"],
+			"Project showcase with visual walkthroughs of coursework and personal software projects.",
+		keywords: ["Junyong Choi", "portfolio", "projects", "showcase"],
 	},
 
 	{
 		page: "projects",
 		description:
-			"I've worked on a variety of projects over the years and I'm proud of the progress I've made. Many of these projects are open-source and available for others to explore and contribute to.",
-		keywords: ["Tharindu", "Tharindu N", "Tharindu Nayanajith"],
+			"Work samples and GitHub project repositories (redirects to work samples).",
+		keywords: [
+			"Junyong Choi",
+			"GitHub",
+			"student projects",
+			"full-stack",
+		],
 	},
 
 	{
 		page: "contact",
 		description:
-			"If you're interested in collaborating on a project, feel free to reach out to me. I'm always open to new ideas and opportunities.",
-		keywords: ["Tharindu", "Tharindu N", "Tharindu Nayanajith"],
+			"Contact Junyong Choi for collaboration or opportunities. Email, LinkedIn, and GitHub links.",
+		keywords: ["Junyong Choi", "contact", "email", "LinkedIn"],
 	},
 ];
 

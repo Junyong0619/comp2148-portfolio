@@ -1,56 +1,69 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 
 import "./styles/navBar.css";
 
-const NavBar = (props) => {
-	const { active } = props;
+const NavBar = () => {
+	const { pathname } = useLocation();
+
+	const rubricActive =
+		pathname === "/"
+			? "profile"
+			: pathname === "/resume"
+				? "resume"
+				: pathname === "/work-samples" || pathname === "/projects"
+					? "work-samples"
+					: pathname === "/achievements"
+						? "achievements"
+						: pathname === "/contact"
+							? "contact"
+							: null;
 
 	return (
 		<React.Fragment>
 			<div className="nav-container">
-				<nav className="navbar">
+				<nav className="navbar" aria-label="Primary portfolio sections">
 					<div className="nav-background">
 						<ul className="nav-list">
 							<li
 								className={
-									active === "home"
+									rubricActive === "profile"
 										? "nav-item active"
 										: "nav-item"
 								}
 							>
-								<Link to="/">Home</Link>
+								<Link to="/">Profile</Link>
 							</li>
 							<li
 								className={
-									active === "about"
+									rubricActive === "resume"
 										? "nav-item active"
 										: "nav-item"
 								}
 							>
-								<Link to="/about">About</Link>
+								<Link to="/resume">Resume</Link>
 							</li>
 							<li
 								className={
-									active === "projects"
+									rubricActive === "work-samples"
+										? "nav-item active nav-item-long"
+										: "nav-item nav-item-long"
+								}
+							>
+								<Link to="/work-samples">Work Samples</Link>
+							</li>
+							<li
+								className={
+									rubricActive === "achievements"
 										? "nav-item active"
 										: "nav-item"
 								}
 							>
-								<Link to="/projects">Projects</Link>
+								<Link to="/achievements">Achievements</Link>
 							</li>
 							<li
 								className={
-									active === "articles"
-										? "nav-item active"
-										: "nav-item"
-								}
-							>
-								<Link to="/articles">Showcase</Link>
-							</li>
-							<li
-								className={
-									active === "contact"
+									rubricActive === "contact"
 										? "nav-item active"
 										: "nav-item"
 								}

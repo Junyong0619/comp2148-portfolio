@@ -1,0 +1,33 @@
+.work-samples-page {
+	padding-bottom: 24px;
+}
+
+.work-samples-title {
+	width: 100% !important;
+}
+
+.work-samples-subtitle {
+	width: 100% !important;
+	margin-top: 12px;
+}
+
+.work-samples-showcase-link {
+	margin: 1rem 0 0;
+	font-size: 0.95rem;
+	color: var(--secondary-color);
+	line-height: 1.5;
+}
+
+.work-samples-showcase-link a {
+	color: var(--link-color);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.work-samples-showcase-link a:hover {
+	text-decoration: underline;
+}
+
+.work-samples-list {
+	padding-top: 28px;
+}
